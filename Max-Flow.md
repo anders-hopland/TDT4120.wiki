@@ -3,3 +3,8 @@ The max flow problem is a flow in networks problem. In the max flow problem, the
 * Edmond Karp
 * Dinics Algorithm
 Max flow does also solve another problem, min cut. By finding the maximum flow in a network, we do simultaneously find the min cut of the graph, i.e. the set of edges with a minimum weight that have to be removed from G, so there is no path from S(start) to S(sink) in the graph G.
+
+Min cut theorem:
+```
+The maximum flow has a value equal to the minimum cut
+```
