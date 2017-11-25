@@ -18,8 +18,7 @@ Lenkede lister
   * Øke adresserommet
   * En god hashfunksjon unngår kollisjoner
 
-##
-Rotfaste rotstrukturer
+## Rotfaste rotstrukturer
 * En heap blir representert som et fancy array
 * Heapegenskapen: I en max heap har alle barnenoder lavere verdi enn foreldrenoden
 * Max heapify
@@ -28,6 +27,18 @@ Rotfaste rotstrukturer
 ## Binærsøketre
 * Binærsøketreegeneskapen: I et binærsøketre har alle noder i det venstre subtreet til en node mindre verdier enn noden selv.
 
+## Traversering av grafer
+* Dybde først søk
+  * Går så langt den kommer, så går den bak og prøver neste i veikrysset
+  * Topologisk sortering, rekkefølge på hva som må skje etter hverandre
+* Bredde først søk
+  * Går et steg i alle retninger den klarer i hver iterasjon, sikrer å finne korteste vei i ikke vektede grafer
+* Dijkstra
+* DAG shortest path
+* Minimale spenntrær
+  * Kruskal, finne billigste kanter, ikke sekvensielt
+  * Prim, finne billigste kant, sekvensielt
+  * Begge er grådige algoritmer
 
 
 
