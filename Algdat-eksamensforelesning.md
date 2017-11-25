@@ -95,15 +95,32 @@ Lenkede lister
 * Problem: Et generelt problem. Feks shortest path, knapsack, TST
 * Probleminstans: En spesiell utgave av input
 
-###Beslutningsproblem vs optimaliseringsproblemer
+### Beslutningsproblem vs optimaliseringsproblemer
 * Beslutningsproblem: Krever et ja/nei svar. Finnes det en vei med lengde d fra u til v
 * Optimaliseringsproblem: Finn korteste vei fra u til v
 
-###Problemklasser
+### Problemklasser
 * **NP**: Problemer som kan verifiseres i polynomisk tid (gitt en løsning)
 * **P**: Problemer som kan løses (og dermed verifiseres) i polynomisk tid
 * **NPH** (NP hard): Problemer som er minst like vanskelig som alle andre problemer i NP
 * **NPC**: Problemer som er minst like vanskelig som alle andre problemer i NP, og kan verifiseres i polynomisk tid
+
+### Reduksjoner
+* Gitt to problemer, A og B, hvor vi ønsker å redusere B til A. Å redusere B til A betyr at vi kan gjøre om en instans av problem B til en instans av problem A
+* **NB!** Begge problemer må gi samme svar (ja/nei) for en gitt instans
+
+### Clique
+* Gitt en graf G, finnes det en subgraf G´av størrelse k der for hvert par av noder i G, går det en kant mellom dem
+
+### Vertex Cover
+
+
+### TSP (Traveling salesman problem)
+
+
+### Subset Sum
+
+
 
 
 
