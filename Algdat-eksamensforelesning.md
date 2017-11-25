@@ -90,6 +90,20 @@ Lenkede lister
   * Select: Average case O(n)
   * Bruker samme partition, men velger pivot på forskjellig måte
 
+## NP
+### Problemer og probleminstanser
+* Problem: Et generelt problem. Feks shortest path, knapsack, TST
+* Probleminstans: En spesiell utgave av input
+
+###Beslutningsproblem vs optimaliseringsproblemer
+* Beslutningsproblem: Krever et ja/nei svar. Finnes det en vei med lengde d fra u til v
+* Optimaliseringsproblem: Finn korteste vei fra u til v
+
+###Problemklasser
+* **NP**: Problemer som kan verifiseres i polynomisk tid (gitt en løsning)
+* **P**: Problemer som kan løses (og dermed verifiseres) i polynomisk tid
+* **NPH** (NP hard): Problemer som er minst like vanskelig som alle andre problemer i NP
+* **NPC**: Problemer som er minst like vanskelig som alle andre problemer i NP, og kan verifiseres i polynomisk tid
 
 
 
