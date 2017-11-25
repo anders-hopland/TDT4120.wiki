@@ -50,5 +50,48 @@ Lenkede lister
   * Distansematrise
   * Sekvensmatrise
 
+## Dynamisk programmering
+* 0-1 knapsack er et eksempel på dynamisk prgrammering
+* Brukes blant annet i fibonacci tall, for å få ut riktig resultat. Fibonacci blir eksponentielt
+* Løser problemer som er satt sammen av tidligere løste problemer.
+* Vi må ha:
+  * Optimal substruktur
+  * Overlappende delproblemer
+* Flere DP algoritmer fra andre deler av pensum:
+  * Floyd Warshall
+  * Bellman Ford
+  * DAG shortest path
+  * For å ha optimal substruktur må delproblemene være uavhengig
+
+## Grådighet
+* Aktivitetsutvalg
+* Må ha optimal substruktur.
+* Ved å ta lokalt optimale valg, vil summen av optimale grådige lokale valg bli det globalt beste valget.
+* En grådig algoritme er optimal hvis
+  * Problemet har grådighetsegenskapen
+  * Problemet har optimal susbtruktur (Løs problemet og sett det sammen i dag. 
+* Fractional knapsack er et eksempel på en grådig algoritme.
+* Huffman codes
+  * Brukes til bla komprimering
+    * Ser på frekvensen av forekomster av noder.
+    * Kan feks komprimere tekst.
+
+## Sortering
+* Nedre grense for sammenligningsbasert sortering er Omega(n * lg(n))
+* Sortering i lineær tid har begrensninger som kun heltall og innenfor en gitt range eller sannsynlighetsfordeling
+* Radix Sort
+  * Radix betyr siffer
+  * Består av to sorteringsalgoritmer
+  * Sorterer siffer etter siffer, og bruker counting sort som en subrutine for sorteringen
+  * Tre sorteringsalgoritmer medlineær kjøretid, radix, bucket og counting sort
+### Seleksjonsproblemet
+* Finn det n-te elementet i en usortert sekvens
+  * Randomized Select: average case O(n)
+  * Select: Average case O(n)
+  * Bruker samme partition, men velger pivot på forskjellig måte
+
+
+
+
 
 
