@@ -40,6 +40,15 @@ Lenkede lister
   * Prim, finne billigste kant, sekvensielt
   * Begge er grådige algoritmer
 
+## Relaxing (Ikke spesielt avslappende)
+* Bellman Ford bruker Relax på alle kanter. Kan ha negative sykler
+* Bellman Ford kan brukes til å finne ut om en graf har negative sykler
+
+## Korteste vei - alle til alle
+* Kan kjøre Dijkstra eller Bellman Ford fra alle noder, men det finnes bedre løsninger.
+* Floyd Warshall er den beste algoritmen i dette tilfellet, og har kjøretid Theta(V^3)
+  * Distansematrise
+  * Sekvensmatrise
 
 
 
