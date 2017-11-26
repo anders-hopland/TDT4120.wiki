@@ -18,3 +18,6 @@ Nedre grense på sammenligningsbaserte algoritmer er n * lg(n). Dette kan forbig
 * Sett input inn i ulike "bøtter" etter hvilken verdi de har. Deretter sorter hver enkelt bøtte ved hjelp av insertion sort. Siden vi må sortere så små mengder med insertion sort, blir kjøretiden lineær. Dette er grunnen til at input må være uniformt fordelt, hvis ikke blir kjøretiden nærmere n^2.
 
 ## Radix sort
+* Sorter hvert siffer etter hverandre
+* Kan også sortere strenger siden bokstaver kan bli gjort om til tall fra 1-29
+* Kjøretid O(n * k), noe som vil si at den er kvadratisk ved k = n, som feks ved n tall i et n-talls system
