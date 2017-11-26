@@ -107,6 +107,8 @@ Lenkede lister
 
 ### Reduksjoner
 * Gitt to problemer, A og B, hvor vi ønsker å redusere B til A. Å redusere B til A betyr at vi kan gjøre om en instans av problem B til en instans av problem A
+* Reduser fra et kjent NP problem til ditt eget problem
+* **NB!** Viktig å redusere riktig vei!
 * **NB!** Begge problemer må gi samme svar (ja/nei) for en gitt instans
 
 ### Clique
